@@ -2,12 +2,16 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 7 configs · last update: 14:31 20/12/2026
+#announce: t.me/FlareFeedtg · 11 configs · last update: 16:34 20/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#0001 | 🇳🇱 Netherlands | [1225ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vmess://eyJhZGQiOiIxNzIuNjcuMTkwLjE2NCIsImZwIjoiZmlyZWZveCIsImhvc3QiOiJndWFud2FuZy5hd3Nuby5jb20iLCJpZCI6IjZhODlhMjE1LTIyYmYtNGJkNy05NjQyLWI5NWIyZTA5NTgzYSIsIm5ldCI6IndzIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OCIsInBvcnQiOiI0NDMiLCJwcyI6IjAwMDIgfCDimIHvuI8gQ2xvdWRmbGFyZSB8IFsyNjk4bXMwLjBtYnBzXSB8IPCfj7QgQmxhY2sgfCBURzogQEZsYXJlRmVlZHRnIiwic2N5IjoiYXV0byIsInNuaSI6Imd1YW53YW5nLmF3c25vLmNvbSIsInRscyI6InRscyIsInYiOiIyIn0#0002 | ☁️ Cloudflare | [2698ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.98.0:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&sni=abibas.nl.eu.org&fp=chrome&cs=TLS_AES_128_GCM_SHA256%3ATLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3AECDHE-ECDSA-AES128-GCM-SHA256%3AECDHE-RSA-AES128-GCM-SHA256#0003 | ☁️ Cloudflare | [3645ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.3:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=%2Ftyxyws#0004 | ☁️ Cloudflare | [4244ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.96.3:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=%2Ftyxyws#0005 | ☁️ Cloudflare | [4557ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?type=tcp&security=reality&sni=bdc5a0t.lt4.h1clayd.click&fp=ios&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3#0006 | 🇳🇱 Netherlands | [4709ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@ba59b8x.nl15.fenwould.pics:443?encryption=none&security=reality&sni=ba59b8x.nl15.fenwould.pics&pbk=9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18&sid=316b961d2852d759&fp=firefox&type=xhttp&path=/62dd00a41072&host=ba59b8x.nl15.fenwould.pics&mode=auto#0007 | 🇳🇱 Netherlands | [5296ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.195.49.174:443#0001 | 🇩🇪 Germany | [3337ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@3635cct.nl20.h1clayd.shop:443?packetEncoding=xudp&type=tcp&security=reality&sni=3635cct.nl20.h1clayd.shop&fp=firefox&pbk=3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c&sid=ba451acdec853fb8&flow=xtls-rprx-vision#0002 | 🇳🇱 Netherlands | [3996ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6a0s0aVRCRjlTVUR0dmNtMEhFbmVvdEJxQWZGMzh3ajZRUjFKZG9qKzR5OD0@63.33.189.80:443#0003 | 🇮🇪 Ireland | [3536ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#0004 | ☁️ Cloudflare | [4786ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MENPTDZPUC9UUTR0RDZjL2htcmJlYzdRNjFnT0RPRXE2UW5XOW1yZ1NLND0=@3.250.78.235:443#0005 | 🇮🇪 Ireland | [3547ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://214672f2-31c7-438c-8374-53be58ff4b44@sub-edge-07-1g.whitenw.net:20004?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ligastavok.ru&fp=chrome&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a#0006 | 🇷🇺 Russia | [4880ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.194.239.81:443#0007 | 🇩🇪 Germany | [3548ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@13.40.148.99:443#0008 | 🇬🇧 United Kingdom | [3550ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6T084MTdRV0hNaXo1SjBmN0NPemlKaU94bm4wb0xIcm14blNtRndCaVkydz0=@34.244.242.42:443#0009 | 🇮🇪 Ireland | [3555ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.181.171.140:443#0010 | 🇫🇷 France | [3569ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.248.221.182:443#0011 | 🇮🇪 Ireland | [3654ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
