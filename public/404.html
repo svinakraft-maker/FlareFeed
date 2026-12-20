@@ -7,41 +7,55 @@
 <meta name="description" content="Страница не найдена. Перейдите к подпискам FlareFeed.">
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#070708">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="preload" href="/assets/fonts/unbounded-lat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/inter-cyr.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20261105">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+  .nf-wrap { min-height: calc(100vh - 76px); display: grid; place-items: center; padding: 48px 0 72px; text-align: center; }
+  .nf-kicker { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange-2); }
+  .nf-code {
+    margin: 14px 0 6px; font-family: var(--mono); font-weight: 800; line-height: 0.9; letter-spacing: -0.04em;
+    font-size: clamp(96px, 24vw, 220px); color: transparent;
+    background: linear-gradient(180deg, #ffc48a 0%, #ff7a1a 45%, #c9570f 78%, rgba(255,122,26,0.15) 100%);
+    -webkit-background-clip: text; background-clip: text;
+    filter: drop-shadow(0 18px 44px rgba(255, 122, 26, 0.28));
+  }
+  .nf-wrap h1 { margin: 10px 0 12px; font-size: clamp(26px, 4.6vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--white); }
+  .nf-wrap p { max-width: 520px; margin: 0 auto; color: var(--muted); }
+  .nf-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px; }
+  @media (prefers-reduced-motion: reduce) { .nf-code { filter: none; } }
+</style>
 </head>
 <body>
-<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.2 2 4 13.8h6.2L9 22l9.8-12.2h-6.4L13.2 2Z"/></symbol>
-  <symbol id="i-telegram" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
-</svg>
+<a class="skip-link" href="#main">К содержимому</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="/" aria-label="FlareFeed — на главную">
-      <span class="logo-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-bolt"/></svg></span>
-      <span class="logo-word">FLARE<em>FEED</em></span>
+    <a class="brand" href="/" aria-label="FlareFeed — на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><path d="M16.8 4.5c.6 3.2-.7 5.2-2.5 7.1-1.9 2-3.8 3.9-3.8 7.5a5.5 5.5 0 0 0 11 0c0-2-.8-3.6-1.7-5 .3 1.6-.3 2.8-1.3 3.4.2-3.4-1-7.5-1.7-13z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text">Flare<span>Feed</span></span>
     </a>
     <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="https://t.me/FlareFeedtg" target="_blank" rel="noopener">Telegram</a>
       <a class="btn btn-primary btn-sm" href="/">На главную</a>
     </div>
   </div>
 </header>
 
-<main class="wrap notfound" id="main">
-  <p class="section-kicker">404 — не найдено</p>
-  <div class="notfound-code" aria-hidden="true">404</div>
-  <h1>Страница улетела в офлайн</h1>
-  <p>Возможно, ссылка устарела или в адресе опечатка. Подписки и инструкции никуда не делись — вернитесь на главную.</p>
-  <div class="cta-row">
-    <a class="btn btn-primary" href="/">На главную</a>
-    <a class="btn btn-ghost" href="https://t.me/FlareFeedtg" target="_blank" rel="noopener noreferrer">
-      <svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>
-      Telegram
-    </a>
+<main class="wrap nf-wrap" id="main">
+  <div>
+    <p class="nf-kicker">404 — не найдено</p>
+    <div class="nf-code" aria-hidden="true">404</div>
+    <h1>Страница улетела в офлайн</h1>
+    <p>Возможно, ссылка устарела или в адресе опечатка. Подписки и инструкции никуда не делись — вернитесь на главную.</p>
+    <div class="nf-actions">
+      <a class="btn btn-primary" href="/">На главную</a>
+      <a class="btn btn-ghost" href="https://t.me/FlareFeedtg" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
   </div>
 </main>
 </body>
