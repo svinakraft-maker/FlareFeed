@@ -2,66 +2,60 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 61 configs · last update: 07:21 24/12/2026
+#announce: t.me/FlareFeedtg · 55 configs · last update: 08:33 24/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&sni=128.254.186.82#0001 | 🇦🇪 United Arab Emirates | [65ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?insecure=1#0002 | 🇦🇪 United Arab Emirates | [66ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&security=tls&sni=uk-tube-01.stre4m.net#0003 | 🇦🇪 United Arab Emirates | [68ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?insecure=1&sni=127.0.0.1#0004 | 🇦🇪 United Arab Emirates | [76ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?insecure=1&sni=fn.acekai.ru#0005 | 🇫🇮 Finland | [130ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#0006 | 🇳🇱 Netherlands | [171ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#0007 | 🇳🇱 Netherlands | [172ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848#0008 | 🇳🇱 Netherlands | [174ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?allow_insecure=1&path=%2F&security=tls&sni=promo.betust.net#0009 | 🇸🇪 Sweden | [181ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#0010 | 🇸🇪 Sweden | [183ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?allow_insecure=1&path=%2F&security=tls&sni=promo.betust.net#0011 | 🇸🇪 Sweden | [183ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#0012 | 🇩🇪 Germany | [189ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&security=tls&sni=vpn-fr-001.fastervpn.world#0013 | 🇫🇷 France | [198ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&sni=48.102.166.185#0014 | 🇸🇪 Sweden | [199ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz#0015 | 🇸🇬 Singapore | [199ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#0016 | 🇳🇱 Netherlands | [200ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&sni=127.0.0.1#0017 | 🇦🇪 United Arab Emirates | [201ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://9f9f7f19-c093-4d06-b51d-6a14d6ca58cd@50.7.177.156:443?sni=media.syn2.site&fp=firefox#0018 | 🇳🇱 Netherlands | [202ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?insecure=1&sni=mother-earth.fyi%23#0019 | 🇦🇪 United Arab Emirates | [209ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=13.36.234.11#0020 | 🇫🇷 France | [209ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?sni=api.push.apple.com&insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#0021 | 🇳🇱 Netherlands | [210ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=hysteria.udpgw.co#0022 | 🇳🇱 Netherlands | [211ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=vk.com#0023 | 🇳🇱 Netherlands | [216ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://5d0499e9-bf19-4da4-ade2-05065f920421@50.7.177.156:443?sni=media.syn2.site&fp=firefox#0024 | 🇳🇱 Netherlands | [220ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733?insecure=1&sni=qq.edgeo.site#0025 | 🇩🇪 Germany | [222ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=www.bing.com#0026 | 🇫🇷 France | [231ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#0027 | 🇳🇱 Netherlands | [233ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1#0028 | 🇫🇷 France | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#0029 | 🇸🇪 Sweden | [241ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=www.bing.com#0030 | 🇨🇭 Switzerland | [241ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://vpnJEY@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#0031 | 🇩🇪 Germany | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=62.210.7.139#0032 | 🇫🇷 France | [268ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=t.me#0033 | 🇫🇷 France | [272ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#0034 | 🇫🇷 France | [276ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#0035 | 🇳🇱 Netherlands | [276ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?security=tls&insecure=0&sni=de-tg.fastlanehosting.ru#0036 | 🇩🇪 Germany | [277ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=%E2%80%A6#0037 | 🇫🇷 France | [280ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#0038 | 🇩🇪 Germany | [288ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&security=tls&sni=off#0039 | 🇨🇭 Switzerland | [289ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=t.me#0040 | 🇳🇱 Netherlands | [305ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=140.238.213.114#0041 | 🇨🇭 Switzerland | [310ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=bing.com#0042 | 🇫🇷 France | [316ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&sni=91.211.27.231#0043 | 🇵🇱 Poland | [325ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://3a702d4d1de4949005d8431220e040fb@152.67.75.161:443?insecure=1&obfs=salamander&obfs-password=c13f29db6a638ad2b211b9ce2669ef27&sni=www.bing.com#0044 | 🇨🇭 Switzerland | [328ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0#0045 | 🇵🇱 Poland | [328ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1#0046 | 🇨🇭 Switzerland | [331ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#0047 | 🇷🇴 Romania | [343ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#0048 | 🇵🇱 Poland | [353ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=vkvd127.mycdn.me#0049 | 🇳🇱 Netherlands | [368ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#0050 | 🇷🇴 Romania | [379ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=google.com#0051 | 🇷🇴 Romania | [392ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=whatsapp.com#0052 | 🇷🇴 Romania | [401ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?sni=speedtest.tinkoff.ru&insecure=1&allowInsecure=1#0053 | 🇷🇴 Romania | [406ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?sni=css.rbxcdn.com&insecure=1&allowInsecure=1#0054 | 🇷🇴 Romania | [407ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://gf1:gfhysteria2024@185.156.44.99:443?insecure=1&sni=185.156.44.99#0055 | 🇷🇴 Romania | [410ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1#0056 | 🇫🇷 France | [469ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=google.com#0057 | 🇫🇷 France | [489ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=css.rbxcdn.com#0058 | 🇫🇷 France | [503ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1#0059 | 🇯🇵 Japan | [561ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=8.211.175.236%2Cjp#0060 | 🇯🇵 Japan | [580ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#0061 | 🇮🇱 Israel | [640ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://0eb8aa8e7d845ff385fb1f6307c8a95a@62.60.239.64:8443?sni=vienna.allgoodvpn.su#0001 | 🇦🇹 Austria | [56ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?insecure=1&sni=mother-earth.fyi%2523#0002 | 🇦🇪 United Arab Emirates | [65ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?insecure=1&sni=off#0003 | 🇦🇪 United Arab Emirates | [67ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?insecure=1&sni=128.254.186.213#0004 | 🇦🇪 United Arab Emirates | [87ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?insecure=1&sni=fn.acekai.ru#0005 | 🇫🇮 Finland | [162ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#0006 | 🇳🇱 Netherlands | [174ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#0007 | 🇸🇪 Sweden | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#0008 | 🇳🇱 Netherlands | [196ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=vk.com#0009 | 🇳🇱 Netherlands | [203ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://vpnJEY@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#0010 | 🇩🇪 Germany | [207ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1#0011 | 🇫🇷 France | [210ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=13.36.234.11#0012 | 🇫🇷 France | [217ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://3a702d4d1de4949005d8431220e040fb@152.67.75.161:443?insecure=1&obfs=salamander&obfs-password=c13f29db6a638ad2b211b9ce2669ef27&sni=www.bing.com#0013 | 🇨🇭 Switzerland | [217ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#0014 | 🇩🇪 Germany | [223ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?insecure=1#0015 | 🇦🇪 United Arab Emirates | [226ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1#0016 | 🇨🇭 Switzerland | [229ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#0017 | 🇩🇪 Germany | [230ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#0018 | 🇳🇱 Netherlands | [237ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=t.me#0019 | 🇳🇱 Netherlands | [238ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=www.bing.com#0020 | 🇫🇷 France | [241ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=62.210.7.139#0021 | 🇫🇷 France | [241ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848#0022 | 🇳🇱 Netherlands | [243ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?allow_insecure=1&path=%2F&security=tls&sni=promo.betust.net#0023 | 🇸🇪 Sweden | [246ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=hysteria.udpgw.co#0024 | 🇳🇱 Netherlands | [246ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=%E2%80%A6#0025 | 🇫🇷 France | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?security=tls&insecure=0&sni=de-tg.fastlanehosting.ru#0026 | 🇩🇪 Germany | [256ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=t.me#0027 | 🇫🇷 France | [261ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&security=tls&sni=off#0028 | 🇨🇭 Switzerland | [271ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#0029 | 🇫🇷 France | [272ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=google.com#0030 | 🇫🇷 France | [275ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=www.bing.com#0031 | 🇨🇭 Switzerland | [276ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&security=tls&sni=vpn-fr-001.fastervpn.world#0032 | 🇫🇷 France | [283ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#0033 | 🇳🇱 Netherlands | [284ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?allow_insecure=1&path=%2F&security=tls&sni=promo.betust.net#0034 | 🇸🇪 Sweden | [288ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733?insecure=1&sni=qq.edgeo.site#0035 | 🇩🇪 Germany | [289ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1#0036 | 🇫🇷 France | [308ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&sni=48.102.166.185#0037 | 🇸🇪 Sweden | [314ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#0038 | 🇳🇱 Netherlands | [323ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=140.238.213.114#0039 | 🇨🇭 Switzerland | [325ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&sni=91.211.27.231#0040 | 🇵🇱 Poland | [375ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=css.rbxcdn.com#0041 | 🇫🇷 France | [377ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#0042 | 🇷🇴 Romania | [389ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#0043 | 🇷🇴 Romania | [393ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=whatsapp.com#0044 | 🇷🇴 Romania | [398ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#0045 | 🇵🇱 Poland | [413ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=google.com#0046 | 🇷🇴 Romania | [423ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0#0047 | 🇵🇱 Poland | [425ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://gf1:gfhysteria2024@185.156.44.99:443?insecure=1&sni=185.156.44.99#0048 | 🇷🇴 Romania | [458ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?sni=speedtest.tinkoff.ru&insecure=1&allowInsecure=1#0049 | 🇷🇴 Romania | [461ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?sni=css.rbxcdn.com&insecure=1&allowInsecure=1#0050 | 🇷🇴 Romania | [470ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=vkvd127.mycdn.me#0051 | 🇳🇱 Netherlands | [490ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#0052 | 🇮🇱 Israel | [544ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://1798670539%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AlZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY@84.38.185.57:36109?security=tls&obfs=salamander&alpn=h3&obfs-password=9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f&fm=%7B%22udp%22%3A%5B%7B%22type%22%3A%22salamander%22%2C%22settings%22%3A%7B%22password%22%3A%229bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f%22%7D%7D%5D%2C%22quicParams%22%3A%7B%7D%7D&insecure=0&sni=nl3.lumacache.com#0053 | 🇷🇺 Russia | [545ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=bing.com#0054 | 🇫🇷 France | [655ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=138.2.73.238#0055 | 🇸🇬 Singapore | [716ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
