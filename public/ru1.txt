@@ -2,9 +2,14 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 4 configs · last update: 22:20 25/12/2026
+#announce: t.me/FlareFeedtg · 9 configs · last update: 00:23 26/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6d3FRWkRnb2xCb3Irdi9xNVlsdzF0eVRKUXFSeHA1cWtIK1lSY1pBTkJHST0=@34.241.165.3:443#0001 | 🇮🇪 Ireland | [7176ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.153.209:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F#0002 | ☁️ Cloudflare | [7398ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TjFuZmREaGg2cVI1Z2tndi96K0FCMHJVMnQzemtLRE0ydlNXUTJrSzRhVT0=@15.224.203.127:443#0003 | 🇫🇷 France | [7534ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.0.172:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#0004 | ☁️ Cloudflare | [7430ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.170.86.246:443#0001 | 🇬🇧 United Kingdom | [4515ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443?allowInsecure=1&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&sni=proxy.csctvawtfagent.com&type=ws#0002 | ☁️ Cloudflare | [6607ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.digitalocean.com:443?allowInsecure=1&insecure=1&type=ws&security=tls&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com&fp=chrome&alpn=http/1.1#0003 | ☁️ Cloudflare | [5769ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.164.245:443#0004 | 🇫🇷 France | [4653ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.40.199:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#0005 | ☁️ Cloudflare | [6068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZVlWYVJIOEtSL3MyYkRxTG1JYVh1NE05MC95ZUdwVkJJNFEvekZHT3ZzZz0@34.245.4.98:443#0006 | 🇮🇪 Ireland | [4658ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999#0007 | 🇺🇸 United States | [4890ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.198:19999#0008 | 🇺🇸 United States | [4929ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999#0009 | 🇺🇸 United States | [5100ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
