@@ -2,16 +2,12 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 11 configs · last update: 18:27 28/12/2026
+#announce: t.me/FlareFeedtg · 7 configs · last update: 20:30 28/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-hy2://1798670539:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:lZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY@84.38.185.57:36109?obfs=salamander&obfs-password=9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f&sni=nl3.lumacache.com#0001 | 🇷🇺 Russia | [1347ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999#0002 | 🇩🇪 Germany | [409ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http%2F1.1&type=ws&host=adheres-scruple.quick-cdn.net&path=%2Fws&insecure=0#0003 | ⚡ Fastly | [1332ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://1798670539%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AWdVMOpamm8prwVC8MYnyGOWJj7LqgMCb3YXiJovkixo@84.38.185.57:36115?obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b&sni=kz2.lumacache.com&alpn=h3#0004 | 🇷🇺 Russia | [6707ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.27:19999#0005 | 🇨🇭 Switzerland | [424ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.43:52014?security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp#0006 | 🇧🇷 Brazil | [1405ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.81:19999#0007 | 🇨🇭 Switzerland | [426ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@anecdotal-part.video-streams.org:443?path=%2Fws&security=tls&encryption=none&host=anecdotal-part.video-streams.org&fp=chrome&type=ws&allowInsecure=0&sni=anecdotal-part.video-streams.org#0008 | ⚡ Fastly | [1421ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bVNXRmUrRVFaSFY2aG9pQUxFZUduLzhmQTNMV1B5LzNLYk9BZ0xaWXkxMD0@34.245.145.19:443#0009 | 🇮🇪 Ireland | [1647ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.183.95:443#0010 | 🇩🇪 Germany | [2099ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@8.211.120.204:443#0011 | 🇩🇪 Germany | [2742ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#0001 | 🇺🇸 United States | [2934ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@3.38.185.207:443?allowInsecure=1&sni=3.38.185.207#0002 | 🇰🇷 South Korea | [4067ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp#0003 | 🇧🇷 Brazil | [3720ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.72:19999#0004 | 🇺🇸 United States | [3061ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@3.38.185.207:443?allowInsecure=1#0005 | 🇰🇷 South Korea | [4212ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.25:52014?type=tcp&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision#0006 | 🇧🇷 Brazil | [3808ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.175.114.228:443#0007 | 🇬🇧 United Kingdom | [3091ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
