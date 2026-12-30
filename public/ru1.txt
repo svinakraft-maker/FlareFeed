@@ -2,8 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 3 configs · last update: 00:18 31/12/2026
+#announce: t.me/FlareFeedtg · 2 configs · last update: 02:21 31/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#0001 | ☁️ Cloudflare | [1671ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vmess://eyJhZGQiOiJjZi44Nzc3NzEueHl6IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiIiLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsIm5ldCI6IndzIiwicGF0aCI6Ii93cz9lZD0yMDQ4IiwicG9ydCI6IjQ0MyIsInBzIjoiMDAwMiB8IOKYge+4jyBDbG91ZGZsYXJlIHwgWzQ4NDdtczAuMG1icHNdIHwg8J+PtCBCbGFjayB8IFRHOiBARmxhcmVGZWVkdGciLCJzY3kiOiJhdXRvIiwic25pIjoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ#0002 | ☁️ Cloudflare | [4847ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#0003 | ☁️ Cloudflare | [1673ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#0001 | 🇷🇺 Russia | [811ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://bpb-trojan@www.vpslook.com:443?security=tls&sni=wingsingbox.pages.dev&alpn=h3&fp=randomized&allowlnsecure=1&type=ws&host=wingsingbox.pages.dev&path=%2Ftr%3Fed%3D2560#0002 | 🇩🇪 Germany | [810ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
