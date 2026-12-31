@@ -2,9 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 4 configs · last update: 09:05 31/12/2026
+#announce: t.me/FlareFeedtg · 2 configs · last update: 11:08 31/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?allowInsecure=1&insecure=1&type=ws&security=tls&path=%2Ftrojan-cf&host=proxy.csctvawtfagent.com&sni=proxy.csctvawtfagent.com&fp=android#0001 | ☁️ Cloudflare | [2900ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@91.107.188.129:2083?fp=chrome&security=tls&sni=site.check-looks.space&type=ws#0002 | 🇩🇪 Germany | [1299ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6MCwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hscy9jY3R2NXBoZC5tM3U4P1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwb3J0Ijo0NDMsInBzIjoiMDAwMyB8IOKYge+4jyBDbG91ZGZsYXJlIHwgWzI5MThtczAuMG1icHNdIHwg8J+PtCBCbGFjayB8IFRHOiBARmxhcmVGZWVkdGciLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0#0003 | ☁️ Cloudflare | [2918ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&fp=&type=ws&path=/trojan-cf#0004 | ☁️ Cloudflare | [4129ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.135:19999?udp=1#0001 | 🇺🇸 United States | [998ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.165.15:443#0002 | 🌐 Unknown | [2629ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
