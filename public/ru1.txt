@@ -2,7 +2,22 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 2 configs · last update: 02:21 31/12/2026
+#announce: t.me/FlareFeedtg · 17 configs · last update: 04:24 31/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#0001 | 🇷🇺 Russia | [811ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://bpb-trojan@www.vpslook.com:443?security=tls&sni=wingsingbox.pages.dev&alpn=h3&fp=randomized&allowlnsecure=1&type=ws&host=wingsingbox.pages.dev&path=%2Ftr%3Fed%3D2560#0002 | 🇩🇪 Germany | [810ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.80:52446?insecure=1&sni=api.push.apple.com&obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d#0001 | 🇮🇹 Italy | [618ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.83:19999#0002 | 🇮🇹 Italy | [419ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&path=/trojan-cf&host=proxy.csctvawtfagent.com#0003 | ☁️ Cloudflare | [2775ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://767b6340-96dc-4aa0-8013-a8af7513d920@104.26.13.140:8443?host=c7dabe95.proxy-978.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=c7dabe95.proxy-978.pages.dev&type=ws#0004 | ☁️ Cloudflare | [803ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#0005 | 🇺🇸 United States | [2206ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://767b6340-96dc-4aa0-8013-a8af7513d920@russia.com:2087?host=c7dabe95.proxy-978.pages.dev&path=%2F%3Fed%3D2560&security=tls&sni=c7dabe95.proxy-978.pages.dev&type=ws&fp=firefox#0006 | ☁️ Cloudflare | [896ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1&sni=maps.google.com#0007 | 🇺🇸 United States | [5115ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://2b8738de-1af5-4267-b101-c05707769ed4@fans.liverpool.qzz.io:2083?security=tls&type=ws&path=/eyJqdW5rIjoiY0Y0cENQUmxsNyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=?ed=2560&host=fans.liverpool.qzz.io&packetEncoding=xudp&alpn=http/1.1&sni=FANs.LIVeRPOol.QZz.IO&fp=chrome&encryption=none#0008 | ☁️ Cloudflare | [909ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@172.64.145.94:443?&security=tls&fp=chrome&sni=powered-by-surena.configfarsi695fd01a94fe7.workers.dev&type=ws&headerType=none&host=powered-by-surena.configfarsi695fd01a94fe7.workers.dev&path=%2Ffp%3Dchrome#0009 | ☁️ Cloudflare | [1070ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://a21b9103-1693-49c1-8dc9-e8e8098ee969@172.67.78.117:2053?security=tls&type=ws&path=%2F&host=helloapps.cc.cd&packetEncoding=xudp&sni=helloapps.cc.cd&fp=chrome#0010 | ☁️ Cloudflare | [1083ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@104.17.213.101:2083?security=tls&type=ws&path=/zip/items/ads&host=d39333476.pages.dev&packetEncoding=xudp&sni=d39333476.pages.dev&fp=chrome#0011 | ☁️ Cloudflare | [1088ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@104.17.3.81:443?&security=tls&fp=chrome&sni=nautica-cff.kloningstrife002.workers.dev&type=ws&headerType=none&host=nautica-cff.kloningstrife002.workers.dev&path=%2F138.2.74.219-28616#0012 | ☁️ Cloudflare | [1090ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=qq&type=ws&allowInsecure=0&sni=site.check-looks.space#0013 | ☁️ Cloudflare | [1202ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://8895be79-9817-4011-b81a-14a35a3d328e@104.18.40.171:443?&security=tls&sni=wallweb-boi.pages.dev&type=ws&headerType=none&host=wallweb-boi.pages.dev&path=%2F#0014 | ☁️ Cloudflare | [1225ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&host=site.check-looks.space&fp=chrome&type=ws&sni=site.check-looks.space#0015 | ☁️ Cloudflare | [1298ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?type=httpupgrade&security=tls&fp=chrome&sni=d23br0fn2cyr09.cloudfront.net&host=d23br0fn2cyr09.cloudfront.net&encryption=none#0016 | 🇹🇷 Turkey | [1381ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@62.72.166.255:443?host=j8zyajexutxs.gdzliieyu01s.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-0&security=tls&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&type=ws&encryption=none#0017 | ☁️ Cloudflare | [2064ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
