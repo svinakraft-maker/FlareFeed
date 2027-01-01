@@ -2,8 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 3 configs · last update: 13:36 01/01/2027
+#announce: t.me/FlareFeedtg · 2 configs · last update: 15:39 01/01/2027
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-hysteria2://abfae885c5eb764bacb3f6e4911e2e6e71b77004bcce4f24@161.114.115.174:443?security=tls&insecure=0#0001 | 🇺🇸 United States | [1473ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#0002 | ☁️ Cloudflare | [2022ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://piFY4aTsACl4mfze@198.104.121.78:8443?sni=us.bubulf.xyz#0003 | 🇺🇸 United States | [1474ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.135:19999#0001 | 🇺🇸 United States | [932ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5@openai.com:2083?&security=tls&fp=unsafe&sni=mizan.testupload.ir&type=ws&headerType=none&host=mizan.testupload.ir&path=%2Fghortangooleh#0002 | ☁️ Cloudflare | [1547ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
