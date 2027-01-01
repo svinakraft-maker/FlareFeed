@@ -2,7 +2,13 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 2 configs · last update: 17:41 01/01/2027
+#announce: t.me/FlareFeedtg · 8 configs · last update: 19:44 01/01/2027
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#0001 | 🇯🇵 Japan | [788ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.185.136:443#0002 | 🇩🇪 Germany | [1094ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.185.136:443#0001 | 🇩🇪 Germany | [1091ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#0002 | ☁️ Cloudflare | [3045ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://1d6659c2-65d4-4e8c-8632-59c6ed5d0e1d@piracy-android.video-streams.org:443?path=%2Fws&security=tls&alpn=http%2F1.1&host=piracy-android.video-streams.org&fp=chrome&type=ws&sni=piracy-android.video-streams.org&encryption=none#0003 | ⚡ Fastly | [1581ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vmess://eyJhZGQiOiIxNzIuNjcuMTkwLjE2NCIsImFpZCI6IjAiLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiIwMDA0IHwg4piB77iPIENsb3VkZmxhcmUgfCBbMzY0OW1zMC4wbWJwc10gfCDwn4+0IEJsYWNrIHwgVEc6IEBGbGFyZUZlZWR0ZyIsInNjeSI6ImF1dG8iLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0#0004 | ☁️ Cloudflare | [3649ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://a97b4f58-0d47-416f-9ecd-dfdf20f31bf7@minimize-evenness.cdn-content.com:443?&security=tls&fp=chrome&sni=minimize-evenness.cdn-content.com&type=ws&headerType=none&host=minimize-evenness.cdn-content.com&path=%2Fws#0005 | ⚡ Fastly | [1583ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://916e4382-273b-4935-b0bc-ca7cc8eabea7@adheres-scruple.quick-cdn.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=adheres-scruple.quick-cdn.net&type=ws&headerType=none&host=adheres-scruple.quick-cdn.net&path=%2Fws#0006 | ⚡ Fastly | [1817ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://6e03b469-ef2b-4679-9ded-af8800c3898e@adheres-scruple.quick-cdn.net:443?alpn=http%2F1.1&fp=chrome&host=adheres-scruple.quick-cdn.net&path=%2Fws&security=tls&sni=adheres-scruple.quick-cdn.net&type=ws#0007 | ⚡ Fastly | [2738ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#0008 | ☁️ Cloudflare | [5809ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
