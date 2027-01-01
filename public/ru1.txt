@@ -2,12 +2,12 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 7 configs · last update: 22:05 01/01/2027
+#announce: t.me/FlareFeedtg · 7 configs · last update: 00:07 02/01/2027
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#0001 | 🇱🇻 Latvia | [625ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#0002 | 🇯🇵 Japan | [642ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=/?TELEGRAM-TOOTFFARANGI?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#0003 | ☁️ Cloudflare | [4377ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1&sni=maps.google.com#0004 | 🇺🇸 United States | [1324ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.185.136:443#0005 | 🇩🇪 Germany | [1544ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#0006 | 🇺🇸 United States | [1326ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com#0007 | 🇰🇷 South Korea | [2248ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0=@fi-hs-006.superfast-vpn.com:35264#0001 | 🇫🇮 Finland | [406ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://741d7d35-e349-4760-9f80-a54de667fe14@www.speedtest.net:443?path=/ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=viip.abbaas.net&fp=chrome&type=ws&allowInsecure=0&sni=viip.abbaas.net#0002 | ☁️ Cloudflare | [1381ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vmess://eyJhZGQiOiIxMDQuMTguNDIuMTYzIiwiYWlkIjoiMCIsImhvc3QiOiJndWFud2FuZy5hd3Nuby5jb20iLCJpZCI6IjZhODlhMjE1LTIyYmYtNGJkNy05NjQyLWI5NWIyZTA5NTgzYSIsIm5ldCI6IndzIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OCIsInBvcnQiOiI0NDMiLCJwcyI6IjAwMDMgfCDimIHvuI8gQ2xvdWRmbGFyZSB8IFszMzMybXMwLjBtYnBzXSB8IPCfj7QgQmxhY2sgfCBURzogQEZsYXJlRmVlZHRnIiwic2N5IjoiYXV0byIsInNuaSI6Imd1YW53YW5nLmF3c25vLmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ#0003 | ☁️ Cloudflare | [3332ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.201.9:19999#0004 | 🇺🇸 United States | [1003ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#0005 | ☁️ Cloudflare | [2833ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vmess://eyJhZGQiOiJndWFud2FuZy5hd3Nuby5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hscy9jY3R2NXBoZC5tM3U4IiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiMDAwNiB8IOKYge+4jyBDbG91ZGZsYXJlIHwgWzMzMzNtczAuMG1icHNdIHwg8J+PtCBCbGFjayB8IFRHOiBARmxhcmVGZWVkdGciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9#0006 | ☁️ Cloudflare | [3333ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#0007 | ☁️ Cloudflare | [2836ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
