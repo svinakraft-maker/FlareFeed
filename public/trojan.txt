@@ -2,44 +2,32 @@
 #profile-update-interval: 1
 #support-url: https://t.me/FlareFeedtg
 #profile-web-page-url: https://github.com/svinakraft-maker/FlareFeed
-#announce: t.me/FlareFeedtg · 39 configs · last update: 16:16 01/01/2027
+#announce: t.me/FlareFeedtg · 27 configs · last update: 17:34 01/01/2027
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@193.108.119.29:443?sni=blog.iloverussia2026.com&type=tcp&fp=chrome#0001 | 🇩🇪 Germany | [94ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://Mj5nBFLSbUzPPJwjBa-WgS9ZnANpH01e@194.48.217.22:5443?security=tls&sni=m2.mincreaft.com&fp=&type=tcp#0002 | 🇩🇪 Germany | [109ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://B7uhruMgFAykL-yBmo0ary0v1U0BFF9o@m4.mincreaft.com:5443?security=tls&alpn=http/1.1&fp=&type=tcp#0003 | 🇩🇪 Germany | [110ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://Ue83bJYxUdBbpcm5wt7R32HR3HaCTWzx@static.24ip.me:443?security=tls&sni=static.24ip.me&fp=&type=tcp#0004 | 🇵🇱 Poland | [115ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.19:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=www.yourultimateprofessionalcareerhub.com#0005 | 🇨🇭 Switzerland | [120ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.251:443?security=tls&sni=resources.discovergreatjobsandadvanceyourcareer.com&fp=&type=tcp#0006 | 🇪🇸 Spain | [170ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#0007 | 🇱🇻 Latvia | [173ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.244:443?security=tls&headerType=none&type=tcp&sni=api.discovergreatjobsandadvanceyourcareer.com#0008 | 🇪🇸 Spain | [173ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://pjqRC5wfEFhYTyiaKF@ee-1.tr202604.com:443?sni=ee-1.tr202604.com&allowInsecure=1&type=tcp%20#0009 | 🇪🇪 Estonia | [190ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none&path=/#0010 | 🇧🇪 Belgium | [221ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none&path=%2f#0011 | 🇧🇪 Belgium | [233ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#0012 | 🇧🇪 Belgium | [234ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443#0013 | 🇧🇪 Belgium | [241ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://AG4yPUSazj57DBFnKG@ee-1.tr202604.com:443?security=tls&fp=&type=tcp#0014 | 🇪🇪 Estonia | [242ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#0015 | 🇧🇪 Belgium | [291ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#0016 | 🇱🇻 Latvia | [314ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.122.46:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=searchnationwidecareerchangehelperandguidancetoday.com#0017 | 🇺🇸 United States | [320ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.152:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=learn.connectingpeoplewithgreatjobs.com#0018 | 🇨🇦 Canada | [337ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.74:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=api.connectingpeoplewithgreatjobs.com#0019 | 🇨🇦 Canada | [341ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.48:443?security=tls&sni=courses.connectingpeoplewithgreatjobs.com#0020 | 🇨🇦 Canada | [341ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.211:443?security=tls&sni=api.explorecreativejobsandenhanceyourcareerportfolio.com&fp=chrome&type=tcp#0021 | 🇺🇸 United States | [342ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.122.7:443?sni=www.searchnationwidecareerchangehelperandguidancetoday.com&peer=www.searchnationwidecareerchangehelperandguidancetoday.com&security=tls#0022 | 🇺🇸 United States | [347ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.122.113:443?security=tls&sni=api.searchnationwidecareerchangehelperandguidancetoday.com#0023 | 🇺🇸 United States | [349ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.81:443?security=tls&sni=www.healthcarejobshubenhancemedicalprofessionalskillstoday.com&type=tcp#0024 | 🇺🇸 United States | [350ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.59:443?security=tls&sni=api.nextjobopportunityandclaimyouridealrole.com&fp=chrome&type=tcp#0025 | 🇺🇸 United States | [350ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.224:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=resources.discoverfreshgraduatejobsstartyourprofessionaljourney.com#0026 | 🇺🇸 United States | [370ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com&peer=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com&security=tls#0027 | 🇺🇸 United States | [387ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.106:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=www.findconnectwithemployersandbuildprofessionalnetwork.com#0028 | 🇺🇸 United States | [420ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.126:443?allowInsecure=1&security=tls&sni=resources.findconnectwithemployersandbuildprofessionalnetwork.com&type=tcp#0029 | 🇺🇸 United States | [424ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.31:443?sni=unlockyourfuturefindyourperfectcareer.com&type=tcp&fp=chrome#0030 | 🇺🇸 United States | [483ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://dba20dcb635e430fa4d3bfc303a149d2@blog.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=blog.findlocaljobnetworkandbuildcommunityconnections.com#0031 | 🇺🇸 United States | [484ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://f0eb8c92ce8946aaba856569cff1a16b@216.106.186.33:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com#0032 | 🇺🇸 United States | [488ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.121:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=www.unlockyourfuturefindyourperfectcareer.com#0033 | 🇺🇸 United States | [488ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://242a3d8eee5e4ed1a6bfa4141d549a25@216.106.186.66:443?allowInsecure=1&sni=www.findlocaljobnetworkandbuildcommunityconnections.com&type=tcp#0034 | 🇺🇸 United States | [495ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://2ee85121-31de-4581-a492-eb00f606e392@23.95.14.5:443?security=tls&headerType=none&type=tcp&sni=rc9.freeguard.org#0035 | 🇺🇸 United States | [513ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://2ee85121-31de-4581-a492-eb00f606e392@192.3.107.252:443?security=tls&sni=rc8.freeguard.org#0036 | 🇺🇸 United States | [517ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://UX82473651@91.243.81.119:443?security=tls&sni=keen-mammal.otter826.click&fp=&type=tcp#0037 | 🇸🇬 Singapore | [542ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.242:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=resources.unlockyourfuturefindyourperfectcareer.com#0038 | 🇺🇸 United States | [556ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@15.235.184.127:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=exploredigitaljobplatformandfindonlinework.com#0039 | 🇸🇬 Singapore | [578ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://WFer-5gN21nfHbVB2N8s71Z74EPUfzVj@pl.zhabulik.ru:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=pl.zhabulik.ru#0001 | 🇫🇮 Finland | [86ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@static.24ip.me:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=static.24ip.me&type=tcp&fp=firefox#0002 | 🇵🇱 Poland | [124ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.9:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=resources.indyourperfectremotetechjobfromthecomfortofhome.com#0003 | 🇳🇱 Netherlands | [131ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?security=tls&sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com#0004 | 🇳🇱 Netherlands | [140ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.215:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.indyourperfectremotetechjobfromthecomfortofhome.com#0005 | 🇳🇱 Netherlands | [155ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.222:443?security=tls&sni=yourultimateprofessionalcareerhub.com&fp=&type=tcp#0006 | 🇨🇭 Switzerland | [156ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.40:443?security=tls&sni=cdn.discovergreatjobsandadvanceyourcareer.com&fp=&type=tcp#0007 | 🇪🇸 Spain | [163ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.131:443?security=tls&sni=www.discovergreatjobsandadvanceyourcareer.com&fp=chrome&type=tcp#0008 | 🇪🇸 Spain | [165ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://AG4yPUSazj57DBFnKG@de-3.tr202604.com:443?security=tls&fp=&type=tcp#0009 | 🇩🇪 Germany | [203ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?allowInsecure=0&sni=be1.vpnjantit.com#0010 | 🇧🇪 Belgium | [208ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://2ee85121-31de-4581-a492-eb00f606e392@45.91.171.116:443?security=tls&sni=sto.freeguard.org#0011 | 🇸🇪 Sweden | [212ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://2ee85121-31de-4581-a492-eb00f606e392@45.91.171.116:443?type=tcp&security=tls&sni=sto.freeguard.org&path=%2F#0012 | 🇸🇪 Sweden | [212ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://RJbtIstwtcU5buDY3r@194.124.216.175:443?security=tls&sni=nl-4.tr202604.com&fp=android&type=tcp#0013 | 🇳🇱 Netherlands | [267ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none&path=/#0014 | 🇧🇪 Belgium | [323ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#0015 | 🇱🇻 Latvia | [330ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#0016 | 🇱🇻 Latvia | [347ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.237:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=cdn.explorecreativejobsandenhanceyourcareerportfolio.com#0017 | 🇺🇸 United States | [348ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.53:443?sni=www.explorecreativejobsandenhanceyourcareerportfolio.com&type=tcp&fp=chrome#0018 | 🇺🇸 United States | [348ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.49:443?security=tls&sni=cdn.healthcarejobshubenhancemedicalprofessionalskillstoday.com&type=tcp&headerType=none#0019 | 🇺🇸 United States | [351ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.65:443?security=tls&sni=learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com#0020 | 🇺🇸 United States | [390ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://d2adff89-5143-4d67-921f-3478464de5bb@130.0.236.88:443?sni=ua.freeguard.org&peer=ua.freeguard.org&security=tls#0021 | 🇺🇦 Ukraine | [401ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://2ee85121-31de-4581-a492-eb00f606e392@15.204.248.103:443?allowInsecure=1&sni=rs3.freeguard.org#0022 | 🇺🇸 United States | [452ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.142:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=cdn.unlockyourfuturefindyourperfectcareer.com#0023 | 🇺🇸 United States | [478ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://242a3d8eee5e4ed1a6bfa4141d549a25@www.findlocaljobnetworkandbuildcommunityconnections.com:443?sni=www.findlocaljobnetworkandbuildcommunityconnections.com&type=tcp&fp=chrome#0024 | 🇺🇸 United States | [488ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@86.106.119.23:443?allowInsecure=0&sni=gr.freeguard.org#0025 | 🇦🇹 Austria | [532ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://c89b4be208a7edb8edca2c3e847a5e3a@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#0026 | 🇨🇳 China | [556ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@23.106.44.14:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=sj6.freeguard.org#0027 | 🇺🇸 United States | [564ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
